@@ -1,45 +1,34 @@
-<p align="center">
-  <img src="https://atheerq55.github.io/atheer-sql-lab/atheer-logo.webp" alt="ATHEER LABS" width="220">
-</p>
+<div align="center">
 
-<h1 align="center">ATHEER LABS</h1>
+<img src="https://atheerq55.github.io/atheer-sql-lab/atheer-logo.webp" width="180" alt="ATHEER LABS">
 
-<p align="center">معامل تعليمية تفاعلية بالعربية تعمل داخل المتصفح، للتعلم بالتطبيق الفوري دون تثبيت أو إعداد خوادم.</p>
+# Atheer Mohammed Abdullah Qassim
+### أثير محمد عبدالله قاسم
 
-# أثير محمد عبدالله قاسم
+**Mathematics Department Head | Business Data Analytics | Educational Technology**
 
-ماجستير تحليل بيانات الأعمال — جامعة الملك خالد (2025) · رئيسة قسم الرياضيات · عضو هيئة تدريس لبرامج دبلوم جامعية في قواعد البيانات وPython والبرمجة.
+Founder of **ATHEER LABS** — interactive Arabic learning labs for Python, SQL, and Quantitative Aptitude.
 
-## المعامل التفاعلية
+[ATHEER LABS](https://atheerq55.github.io/atheer-python-lab/home.html) · [Google Scholar](https://scholar.google.com/citations?user=ELkkLroAAAAJ) · [ORCID](https://orcid.org/0009-0007-0847-578X)
 
-### 🐍 [معمل Python وتحليل البيانات](https://atheerq55.github.io/atheer-python-lab/)
+</div>
 
-تشغيل Python فوري داخل المتصفح بواجهة عربية، مع اقتراحات كلمات أثناء الكتابة وشرح عربي، ورفع ملفات البيانات، ومكتبات pandas وnumpy وmatplotlib والرسوم، وفتح دفاتر ipynb وحفظها لفتحها في Colab.
+## ATHEER LABS
 
-- [التصحيح الفوري للتمارين](https://atheerq55.github.io/atheer-python-lab/feedback.html)
-- [شرح الأخطاء بالعربية](https://atheerq55.github.io/atheer-python-lab/errors.html)
-- [التمارين المتدرجة وحفظ التقدم](https://atheerq55.github.io/atheer-python-lab/levels.html)
-- [بيانات تدريب سعودية افتراضية](https://atheerq55.github.io/atheer-python-lab/datasets/)
-- [المستودع على GitHub](https://github.com/atheerq55/atheer-python-lab)
+- **Python Lab** — browser Python with autocomplete, Arabic error explanations, leveled exercises, datasets, and instant feedback. [Try it](https://atheerq55.github.io/atheer-python-lab/)
+- **SQL Lab** — real PostgreSQL in the browser with Arabic guidance, exercises, and instant feedback. [Try it](https://atheerq55.github.io/atheer-sql-lab/)
+- **Quantitative Aptitude Lab** — over one million original questions across 46 skills, placement test, foundation lessons, weakness diagnosis, timed training, and exam simulation. [Try it](https://atheerq55.github.io/atheer-python-lab/qudrat.html)
+- **My Classroom** — class-code student registration, progress tracking, assignments, and encouragement. [Open](https://atheerq55.github.io/atheer-python-lab/classroom.html)
+- **Tahsili Mathematics** — coming soon.
 
-### 🗄️ [معمل SQL وقواعد البيانات](https://atheerq55.github.io/atheer-sql-lab/)
+## About
 
-PostgreSQL حقيقي داخل المتصفح، مع محرر وإكمال تلقائي وتنسيق وسجل استعلامات ومتصفح جداول وحفظ ومشاركة، وبيانات بداية جاهزة للتمارين.
+Mathematics Department Head and secondary mathematics educator with 7 years of teaching experience, part-time university diploma faculty, and a master's degree in Business Data Analytics (2025). Research interests include educational technology, interactive learning, data analytics, and AI in education.
 
-- [التصحيح الفوري للتمارين](https://atheerq55.github.io/atheer-sql-lab/feedback.html)
-- [شرح الأخطاء بالعربية](https://atheerq55.github.io/atheer-sql-lab/errors.html)
-- [التمارين المتدرجة وحفظ التقدم](https://atheerq55.github.io/atheer-sql-lab/levels.html)
-- [بيانات تدريب سعودية افتراضية](https://atheerq55.github.io/atheer-sql-lab/datasets/)
-- [المستودع على GitHub](https://github.com/atheerq55/atheer-sql-lab)
+## Skills
 
-### قريبًا
-
-معامل التحصيلي والقدرات ضمن منصة ATHEER LABS التعليمية.
-
-## مهاراتي
-
-SQL · Python · Power BI · Excel Pivot Tables · بناء لوحات المتابعة وتقارير مؤشرات الأداء · تدريس الرياضيات وقواعد البيانات والبرمجة
+Python · SQL · Power BI · Excel · Data Analysis · Interactive Learning Design
 
 ---
 
-© 2026 أثير محمد عبدالله قاسم — ATHEER LABS
+© 2026 Atheer Mohammed Abdullah Qassim — ATHEER LABS
