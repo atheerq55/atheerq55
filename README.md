@@ -5,7 +5,7 @@
 # Atheer Mohammed Abdullah Qassim
 ### أثير محمد عبدالله قاسم
 
-**Mathematics Department Head | Business Data Analytics | Educational Technology**
+**Part-Time University Faculty | Business Data Analytics | Educational Technology**
 
 Founder of **ATHEER LABS** — interactive Arabic learning labs for Python, SQL, and Quantitative Aptitude.
 
@@ -23,7 +23,7 @@ Founder of **ATHEER LABS** — interactive Arabic learning labs for Python, SQL,
 
 ## About
 
-Mathematics Department Head and secondary mathematics educator with 7 years of teaching experience, part-time university diploma faculty, and a master's degree in Business Data Analytics (2025). Research interests include educational technology, interactive learning, data analytics, and AI in education.
+Secondary mathematics educator with 7 years of teaching experience, part-time university diploma faculty, and a master's degree in Business Data Analytics (2025). Research interests include educational technology, interactive learning, data analytics, and AI in education.
 
 ## Skills
 
