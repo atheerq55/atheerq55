@@ -13,13 +13,19 @@ Founder of **ATHEER LABS** — interactive Arabic learning labs for Python, SQL,
 
 </div>
 
+## جرّب ATHEER LABS وشارك رأيك
+
+أدعوكم لتجربة منصة **ATHEER LABS** التعليمية التفاعلية بالعربية، ثم تعبئة استبيان التقييم القصير؛ رأيكم يساعد على تطويرها.
+
+- المنصة: https://atheer-labs.com
+- الاستبيان: https://docs.google.com/forms/d/e/1FAIpQLSccvi3ZKZ3Rcmsoh_Tc9PkESjxvwEeItqh_ze1CzSI5jeBCow/viewform
+
 ## ATHEER LABS
 
 - **Python Lab** — browser Python with autocomplete, Arabic error explanations, leveled exercises, datasets, and instant feedback. [Try it](https://atheer-labs.com/python.html)
 - **SQL Lab** — real PostgreSQL in the browser with Arabic guidance, exercises, and instant feedback. [Try it](https://atheer-labs.com/sql.html)
 - **Quantitative Aptitude Lab** — over one million original questions across 46 skills, placement test, foundation lessons, weakness diagnosis, timed training, and exam simulation. [Try it](https://atheer-labs.com/qudrat.html)
 - **Tahsili Mathematics Lab** — leveled lessons, training, placement, and simulation. [Try it](https://atheer-labs.com/tachseeli.html)
-- **My Classroom** — class-code student registration, progress tracking, assignments, and encouragement. [Open](https://atheer-labs.com/classroom.html)
 
 ## About
 
