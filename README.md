@@ -29,7 +29,7 @@ Founder of **ATHEER LABS** — interactive Arabic learning labs for Python, SQL,
 
 ## About
 
-Mathematics Department Head and secondary mathematics educator with 7 years of teaching experience, part-time university diploma faculty, and a master's degree in Business Data Analytics (2025). Research interests include educational technology, interactive learning, data analytics, and AI in education.
+Mathematics Department Head at a private school (مدرسة أهلية) and secondary mathematics educator with 7 years of teaching experience, part-time university diploma faculty, and a master's degree in Business Data Analytics (2025). Research interests include educational technology, interactive learning, data analytics, and AI in education.
 
 ## Skills
 
