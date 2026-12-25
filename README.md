@@ -9,7 +9,7 @@
 
 Founder of **ATHEER LABS** — interactive Arabic learning labs for Python, SQL, and Quantitative Aptitude.
 
-[ATHEER LABS](https://atheerq55.github.io/atheer-python-lab/home.html) · [Google Scholar](https://scholar.google.com/citations?user=ELkkLroAAAAJ) · [ORCID](https://orcid.org/0009-0007-0847-578X)
+[ATHEER LABS](https://atheerq55.github.io/atheer-python-lab/home.html) · [Google Scholar](https://scholar.google.com/citations?user=ELkkLroAAAAJ) · [ORCID](https://orcid.org/0009-0007-0847-578X) · [DOI: 10.5281/zenodo.25617623](https://doi.org/10.5281/zenodo.25617623)
 
 </div>
 
