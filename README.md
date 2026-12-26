@@ -20,6 +20,20 @@ Founder of **ATHEER LABS** — interactive Arabic learning labs for Python, SQL,
 - **Quantitative Aptitude Lab** — over one million original questions across 46 skills, placement test, foundation lessons, weakness diagnosis, timed training, and exam simulation. [Try it](https://atheer-labs.com/qudrat.html)
 - **Tahsili Mathematics Lab** — leveled lessons, training, placement, and simulation. [Try it](https://atheer-labs.com/tachseeli.html)
 
+## التجربة التقنية
+
+بحمد الله انتهيت من تطوير منصتي التعليمية **ATHEER LABS**، وأعمل حاليًا على تجربتها وتطويرها قبل الإطلاق الرسمي 🤍
+
+أبحث عن متطوعين للتجربة التقنية:
+- **5 طلاب جامعة لمعمل Python:** كتابة كود وتشغيله وتصحيح الأخطاء
+- **5 طلاب جامعة لمعمل SQL:** إنشاء جدول وتنفيذ استعلام
+- **5 طلاب ثانوي لمعمل القدرات:** تحديد المستوى وحل 10 أسئلة وتجربة المحاكاة
+- **5 طلاب ثانوي لمعمل التحصيلي رياضيات:** اختيار درس وحل تدريبات ومراجعة الحلول
+
+جرّبوا المعمل المناسب لمرحلتكم، وشاركوني ملاحظاتكم عن الأعطال وسهولة الاستخدام ووضوح الشرح هنا في [Issues](https://github.com/atheerq55/atheerq55/issues)، لأغراض التطوير فقط.
+
+🌐 https://atheer-labs.com/
+
 ## About
 
 Mathematics Department Head at a private school (مدرسة أهلية) and secondary mathematics educator with 7 years of teaching experience, part-time university diploma faculty, and a master's degree in Business Data Analytics (2025). Research interests include educational technology, interactive learning, data analytics, and AI in education.
